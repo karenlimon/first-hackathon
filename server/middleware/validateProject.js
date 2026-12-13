@@ -1,0 +1,1 @@
+//the client sent in bad data like an invalid data type or invalid URL
