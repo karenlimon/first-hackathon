@@ -1,7 +1,7 @@
 //when anything goes wrong, it builds an error response
 
-module.exports = (err,req, res, next) => {
-    let status = err.status || 500;
+export default function errorHandler (err,req, res, next) {
+    let status = err.status || 500; //500 is SERVER ERROR
     let message = err.message; 
 
     if (err.type === 'entity.parse.failed') {
