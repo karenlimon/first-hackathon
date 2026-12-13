@@ -6,12 +6,12 @@ create table jobs (
     github-url TEXT NOT NULL
     status TEXT NOT NULL 
 )
-INSERT INTO jobs (id, developer-title) VALUES ('Bandit', 'Backend Developer');
+INSERT INTO jobs (id, developer-title, project-title, project-description, github-url, status) VALUES ('Bandit', 'Backend Developer', '', '', '', '');
 SELECT * FROM jobs;
-INSERT INTO jobs (id, developer-title) VALUES ('Jinx','Frontend Developer');
+INSERT INTO jobs (id, developer-title, project-title, project-description, github-url, status) VALUES ('Jinx','Frontend Developer', '', '', '', '');
 SELECT * FROM jobs;
-INSERT INTO jobs (id, developer-title) VALUES ('Eugine G','Fullstack Developer');
+INSERT INTO jobs (id, developer-title, project-title, project-description, github-url, status) VALUES ('Eugine G','Fullstack Developer', '', '', '', '');
 SELECT * FROM jobs;
-INSERT INTO jobs (id, developer-title) VALUES ('Murphy','Fullstack');
+INSERT INTO jobs (id, developer-title, project-title, project-description, github-url, status) VALUES ('Murphy','Fullstack', '', '', '', ''); 
 SELECT * FROM jobs;
 
